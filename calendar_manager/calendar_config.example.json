@@ -1,0 +1,9 @@
+{
+    "email": "matthew.fisher@takealot.com",
+    "gmail_app_password": "YOUR_GMAIL_APP_PASSWORD_HERE",
+    "daily_summary_time": "07:00",
+    "weekly_summary_day": "Friday",
+    "weekly_summary_time": "17:00",
+    "include_free_blocks": true,
+    "double_booking_threshold_minutes": 15
+}
